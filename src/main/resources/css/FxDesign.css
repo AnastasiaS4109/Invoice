@@ -1,0 +1,193 @@
+.root {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.scroll-pane {
+    -fx-min-width: 1000;
+    -fx-max-width: 1000;
+    -fx-pref-width: 1000;
+    -fx-min-height: 200;
+    -fx-background: rgb(224, 224, 224);
+    -fx-border-color: rgb(224, 224, 224);
+    -fx-alignment: center;
+}
+
+#hbox {
+    -fx-max-weight: 400;
+    -fx-min-weight: 400;
+    -fx-pref-weight: 400;
+    -fx-min-height: 100;
+    -fx-alignment: center;
+    -fx-padding: 20 125 20 20;
+    -fx-spacing: 20;
+    -fx-background-color: rgb(224, 224, 224);
+    -fx-border-color: rgb(224, 224, 224);
+}
+
+#vbox {
+    -fx-min-width: 1000;
+    -fx-max-width: 1000;
+    -fx-pref-width: 1000;
+    -fx-min-height: 500;
+    -fx-background-color: rgb(224, 224, 224);
+    -fx-alignment: center;
+    -fx-padding: 10 10 10 10;
+    -fx-spacing: 20;
+}
+
+#vbx {
+    -fx-min-width: 70;
+    -fx-min-height: 95;
+    -fx-background-color: rgb(224, 224, 224);
+    -fx-alignment: top-right;
+    -fx-padding: 10 10 10 10;
+    -fx-spacing: 10;
+}
+
+
+.label {
+    -fx-min-width: 70;
+    -fx-max-width: 400;
+    -fx-min-height: 30;
+    -fx-max-height: 30;
+    -fx-pref-height: 30;
+    -fx-text-fill: black;
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 12;
+    -fx-alignment: center-right;
+    -fx-text-alignment: right;
+}
+
+#message {
+    -fx-min-width: 400;
+    -fx-max-width: 400;
+    -fx-pref-width: 400;
+    -fx-min-height: 30;
+    -fx-max-height: 30;
+    -fx-pref-height: 30;
+    -fx-background-color: transparent;
+    -fx-text-fill: rgb(200, 15, 42);
+    -fx-border-color: transparent;
+    -fx-border-width: 3;
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 11;
+    -fx-border-radius: 8;
+    -fx-background-radius: 10;
+    -fx-alignment: baseline-left;
+    -fx-padding: 0 10 0 10;
+    -fx-text-alignment: left;
+}
+
+.text-field {
+    -fx-min-width: 200;
+    -fx-max-width: 200;
+    -fx-pref-width: 200;
+    -fx-min-height: 30;
+    -fx-max-height: 30;
+    -fx-pref-height: 30;
+    -fx-text-fill: black;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12;
+    -fx-text-alignment: left;
+    -fx-border-color: rgb(180, 180, 180);
+    -fx-border-width: 2;
+    -fx-border-radius: 2;
+}
+
+.button {
+    -fx-min-width: 200;
+    -fx-max-width: 200;
+    -fx-pref-width: 200;
+    -fx-min-height: 30;
+    -fx-max-height: 30;
+    -fx-pref-height: 30;
+    /*-fx-border-color: rgb(224, 224, 224);*/
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-background-color: linear-gradient(rgb(175, 175, 175), rgb(185, 185, 185), rgb(192, 200, 205), rgb(200, 215, 220), rgb(210, 230, 225), rgb(220, 255, 229));
+    -fx-text-fill: black;
+    -fx-font-family: "Arial";
+    -fx-font-size: 12;
+    /*
+    -fx-effect: dropshadow(gaussian, rgb(200, 200, 200), 10, 0.2, 2.5, 2.5);
+    */
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+
+.button:hover {
+    -fx-background-color: linear-gradient(rgb(175, 175, 175), rgb(185, 185, 185), rgb(192, 200, 205), rgb(200, 215, 220))
+}
+
+
+.button:pressed {
+    -fx-scale-y: 0.9;
+    -fx-scale-x: 0.9;
+}
+
+.combo-box {
+    -fx-min-width: 200;
+    -fx-max-width: 400;
+    -fx-pref-width: 400;
+    -fx-min-height: 30;
+    -fx-max-height: 30;
+    -fx-pref-height: 30;
+    -fx-border-color: rgb(180, 180, 180);
+    /*-fx-border-color: rgb(224, 224, 224);*/
+     -fx-text-fill: black;
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 12;
+    /*
+    -fx-effect: dropshadow(gaussian, rgb(200, 200, 200), 10, 0.2, 2.5, 2.5);
+    */
+}
+
+.combo-box .text-field{
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+#labelSteps {
+    -fx-min-width: 980;
+    -fx-max-width: 980;
+    -fx-pref-width: 980;
+    -fx-min-height: 30;
+    -fx-background-color: rgb(224, 224, 224);
+    -fx-font-family: "Arial Black";
+    -fx-font-weight: bold;
+    -fx-font-size: 15;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+
+.text-area {
+    -fx-min-width: 980;
+    -fx-max-width: 980;
+    -fx-pref-width: 980;
+    -fx-min-height: 400;
+    -fx-font-family: "Arial Black";
+    -fx-font-size: 12;
+    -fx-alignment: left;
+    -fx-text-alignment: left;
+}
+
+.text-area .scroll-pane {
+    -fx-min-height: 400;
+}
+
+.text-area .content {
+    -fx-alignment: left;
+    -fx-background-color: rgb(224, 224, 224);
+}
+
+.text-area *.text {
+    -fx-text-alignment: left;
+}
+
+
+
+

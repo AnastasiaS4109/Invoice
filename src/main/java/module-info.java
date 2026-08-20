@@ -1,0 +1,51 @@
+module com.invoice {
+    requires javafx.controls;
+    requires javafx.fxml;
+    requires javafx.web;
+    requires java.xml;
+    requires org.apache.poi.ooxml;
+    requires java.desktop;
+    requires org.apache.xmlbeans;
+    requires org.apache.logging.log4j;
+    requires java.sql;
+    exports com.invoice.main;
+    opens com.invoice.main to javafx.fxml;
+    exports com.invoice.disp;
+    opens com.invoice.disp to javafx.fxml;
+    exports com.invoice.disp.types;
+    opens com.invoice.disp.types to javafx.fxml;
+    exports com.invoice.osn_onko_inogorod;
+    opens com.invoice.osn_onko_inogorod to javafx.fxml;
+    exports com.invoice.vmp;
+    opens com.invoice.vmp to javafx.fxml;
+    exports com.invoice.osn_onko_inogorod.xls;
+    opens com.invoice.osn_onko_inogorod.xls to javafx.fxml;
+    exports com.invoice.osn_onko_inogorod.xml;
+    opens com.invoice.osn_onko_inogorod.xml to javafx.fxml;
+    exports com.invoice.osn_onko_inogorod.maps;
+    opens com.invoice.osn_onko_inogorod.maps to javafx.fxml;
+    exports com.invoice.osn_onko_inogorod.usl;
+    opens com.invoice.osn_onko_inogorod.usl to javafx.fxml;
+    exports com.invoice.osn_onko_inogorod.verification;
+    opens com.invoice.osn_onko_inogorod.verification to javafx.fxml;
+    exports com.invoice.main.message;
+    opens com.invoice.main.message to javafx.fxml;
+    exports com.invoice.disp.verification;
+    opens com.invoice.disp.verification to javafx.fxml;
+    exports com.invoice.main.enumeration;
+    opens com.invoice.main.enumeration to javafx.fxml;
+    exports com.invoice.disp.xls;
+    opens com.invoice.disp.xls to javafx.fxml;
+    exports com.invoice.disp.xml;
+    opens com.invoice.disp.xml to javafx.fxml;
+    exports com.invoice.disp.usl;
+    opens com.invoice.disp.usl to javafx.fxml;
+    exports com.invoice.main.design;
+    opens com.invoice.main.design to javafx.fxml;
+    exports com.invoice.main.credentials;
+    opens com.invoice.main.credentials to javafx.fxml;
+    exports com.invoice.main.database;
+    opens com.invoice.main.database to javafx.fxml;
+}
+
+
